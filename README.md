@@ -1445,3 +1445,21 @@ If you use this implementation in your publication, please cite our paper.
 Results are sensitive to hardware, dataset versions and random seeds.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Logging
+
+my-claude-code-setup uses SLF4J with Logback (JSON format in production).
+
+### Log Levels
+| Level | When |
+|-------|------|
+| ERROR | Unrecoverable failures |
+| WARN | Recoverable issues, degraded perf |
+| INFO | Key lifecycle events |
+| DEBUG | Developer diagnostic |
+| TRACE | Low-level details (avoid in prod) |
+
+### Correlation ID
+Every request carries `X-Request-ID` — propagates through logs via MDC.
+Log format: `2026-01-15 10:30:00 INFO  [req-a1b2] com.example.Service - Processed item id=42`
