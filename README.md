@@ -1463,3 +1463,11 @@ my-claude-code-setup uses SLF4J with Logback (JSON format in production).
 ### Correlation ID
 Every request carries `X-Request-ID` — propagates through logs via MDC.
 Log format: `2026-01-15 10:30:00 INFO  [req-a1b2] com.example.Service - Processed item id=42`
+
+
+## Maintenance Status
+This repository is maintained on a best-effort basis.
+Response times may be slow. Critical bugs will be prioritized.
+Feature requests may be deferred or closed.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
